@@ -1,0 +1,29 @@
+.wrapper {
+  --padding-inline: clamp(1rem, 0.0458rem + 4.07vw, 2rem);
+  --max-width: 69.375rem;
+
+  margin-inline: auto;
+  max-width: min(var(--max-width), 100% - 2 * var(--padding-inline));
+
+  @media screen and (min-width: 90em) {
+    --padding-inline: clamp(2rem, -7.5rem + 19.7917vw, 10.3125rem);
+  }
+}
+
+.numbers-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 2.5rem;
+  text-align: center;
+
+  @media screen and (min-width: 48em) {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  @media screen and (min-width: 90em) {
+    flex-direction: column;
+    text-align: start;
+  }
+}

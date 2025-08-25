@@ -1,0 +1,76 @@
+@font-face {
+  font-family: "Epilogue";
+  src: url("../../fonts/Epilogue/Epilogue-Regular.woff2");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Epilogue";
+  src: url("../../fonts/Epilogue/Epilogue-Bold.woff2");
+  font-weight: 700;
+}
+
+:root {
+  --font-size-heading-1: clamp(2.375rem, 1.3rem + 4.58vw, 3.5rem);
+  --letter-spacing-heading-1: 0.014em;
+
+  @media screen and (min-width: 48em) {
+    --font-size-heading-1: clamp(3.5rem, 2.357rem + 2.381vw, 4.5rem);
+  }
+}
+
+body {
+  font-family: "Epilogue";
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.00555em;
+}
+
+.body-md {
+  font-size: 1.125rem;
+}
+
+.body-lg {
+  font-size: 1.25rem;
+}
+
+.body-sm {
+  font-size: 1rem;
+}
+
+.body-xs {
+  font-size: 0.9375rem;
+}
+
+.heading {
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.167;
+  letter-spacing: -0.01em;
+}
+
+.heading--1 {
+  letter-spacing: -0.014em;
+  font-size: clamp(2.375rem, 1.3rem + 4.58vw, 3.5rem);
+
+  @media screen and (min-width: 48em) {
+    font-size: clamp(3.5rem, 2.357rem + 2.381vw, 4.5rem);
+  }
+}
+
+.spaced {
+  letter-spacing: 0.15625em;
+}
+
+.condensed {
+  letter-spacing: -0.01em;
+}
+
+.bold {
+  font-weight: 700;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}

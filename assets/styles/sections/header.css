@@ -1,0 +1,15 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-block: 1.5rem 4rem;
+
+  @media screen and (min-width: 48em) {
+    margin-block: 2rem 5rem;
+  }
+
+  @media screen and (min-width: 90em) {
+    margin-block: 3.125 5rem;
+  }
+}
